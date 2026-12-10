@@ -2,7 +2,7 @@
 
 **Instagram data API · Instagram profile and follower count · Instagram posts and Reels · Instagram comments · Instagram hashtag posts · Reel transcripts.**
 
-Examples for the [okdata](https://okdata.online/?src=gh-instagram-api) Instagram API: 8 live endpoints behind one API key, pay per call from $0.002. No Instagram login, no cookies and no browser, so there is no account to get blocked.
+Examples for the [okdata](https://okdata.online/?src=gh-instagram-api) Instagram API: 16 live endpoints behind one API key, pay per call from $0.0013. No Instagram login, no cookies and no browser, so there is no account to get blocked.
 
 [Sign up free ($0.20 of trial credit)](https://okdata.online/signup/?src=gh-instagram-api) · [All Instagram endpoints](https://okdata.online/apis/instagram/?src=gh-instagram-api) · [Use it from Claude, Cursor or any MCP client](https://okdata.online/mcp/?src=gh-instagram-api)
 
@@ -18,6 +18,14 @@ Examples for the [okdata](https://okdata.online/?src=gh-instagram-api) Instagram
 | [Instagram hashtag posts](https://okdata.online/apis/instagram/hashtags/posts/list/?src=gh-instagram-api) | Public posts under a hashtag, about 10 a page, as search engines find them: caption, author, likes, comments and time posted. Not every post under the tag, and not in time order. | $0.004 a call | `GET /v1/instagram/hashtags/posts/list` |
 | [Instagram reel transcript](https://okdata.online/apis/instagram/posts/transcript/get/?src=gh-instagram-api) | What is said in a reel or video post, by shortcode or link, with timestamps. Videos up to two minutes long. | $0.004 a call | `GET /v1/instagram/posts/transcript/get` |
 | [Instagram account search](https://okdata.online/apis/instagram/users/search/?src=gh-instagram-api) | Find Instagram accounts by keyword, about 20 in one answer and no further pages: handle, name, avatar, verification and whether it is private. | $0.002 a call | `GET /v1/instagram/users/search` |
+| [Instagram post and reel files](https://okdata.online/apis/instagram/posts/media/get/?src=gh-instagram-api) | Where an Instagram post or reel can be downloaded, by shortcode or link: the video file (each version where several are given), every picture of a carousel at full size, the cover and length. The links expire, mostly within hours: download soon after asking. | $0.004 a call | `GET /v1/instagram/posts/media/get` |
+| [Instagram Reels search](https://okdata.online/apis/instagram/reels/search/?src=gh-instagram-api) | Instagram Reels matching a keyword, about 20: caption, plays, likes, comments, length, publish time and the account with its badge. | $0.016 a call | `GET /v1/instagram/reels/search` |
+| [Instagram hashtag search](https://okdata.online/apis/instagram/hashtags/search/?src=gh-instagram-api) | Instagram hashtags matching a keyword, the closest few in rank order: name, link and post count. Use the name with instagram.hashtags.posts.list for its posts. | $0.0013 a call | `GET /v1/instagram/hashtags/search` |
+| [Instagram posts at a place](https://okdata.online/apis/instagram/locations/posts/list/?src=gh-instagram-api) | Public Instagram posts tagged at one place, newest first, about 12 a page: caption, picture or video, likes, comments, publish time and the place name. The location ID is the number in an instagram.com/explore/locations/ link. | $0.0013 a call | `GET /v1/instagram/locations/posts/list` |
+| [Instagram place detail](https://okdata.online/apis/instagram/locations/get/?src=gh-instagram-api) | One Instagram place by its location ID: name, category, address, city, phone, coordinates and how many posts are tagged there. | $0.002 a call | `GET /v1/instagram/locations/get` |
+| [Instagram related accounts](https://okdata.online/apis/instagram/users/related/?src=gh-instagram-api) | The accounts Instagram suggests as similar to one public account, up to about 80: username, name, picture and verification. Private accounts are left out. | $0.004 a call | `GET /v1/instagram/users/related` |
+| [Instagram account stories](https://okdata.online/apis/instagram/users/stories/list/?src=gh-instagram-api) | A public account's live stories (the last 24 hours): picture or video file, length, link stickers, time posted and when it expires. People tagged in a story are left out. | $0.004 a call | `GET /v1/instagram/users/stories/list` |
+| [Instagram posts tagging an account](https://okdata.online/apis/instagram/users/tagged_posts/list/?src=gh-instagram-api) | Public posts that tag one account (its Tagged tab), about 20 a page: caption, picture or video, likes, comments, time and who posted. Shows who features a brand. | $0.004 a call | `GET /v1/instagram/users/tagged_posts/list` |
 
 ## Quick start
 
@@ -76,7 +84,7 @@ Then ask in plain words, for example "Instagram account search: nike". The agent
 
 **Instagram 数据 API · Instagram 账号信息 · Instagram 帖子和 Reels · Instagram 评论采集 · Instagram 话题 · Reels 字幕。**
 
-okdata 的Instagram接口示例：8 个接口在线可用，一个 API Key 调用，按次计费（$0.002 起），不用登录平台账号、不用 Cookie。中文文档：https://okdata.online/zh/apis/instagram/?src=gh-instagram-api · 注册：https://okdata.online/zh/signup/?src=gh-instagram-api · 接入 AI（MCP）：https://okdata.online/zh/mcp/?src=gh-instagram-api
+okdata 的Instagram接口示例：16 个接口在线可用，一个 API Key 调用，按次计费（$0.0013 起），不用登录平台账号、不用 Cookie。中文文档：https://okdata.online/zh/apis/instagram/?src=gh-instagram-api · 注册：https://okdata.online/zh/signup/?src=gh-instagram-api · 接入 AI（MCP）：https://okdata.online/zh/mcp/?src=gh-instagram-api
 
 ## License
 
