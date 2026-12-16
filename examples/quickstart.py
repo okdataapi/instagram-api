@@ -10,7 +10,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
-URL = "https://api.okdata.online/v1/instagram/users/search"
+URL = "https://api.okdata.online/v1/instagram/search/users"
 PARAMS = {"query": "nike"}
 
 
